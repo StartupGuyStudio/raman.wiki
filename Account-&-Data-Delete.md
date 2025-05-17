@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title> Dost – Account & Data Deletion</title>
+  <title>Dost App – Account & Data Deletion</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -19,6 +19,9 @@
     ul {
       line-height: 1.7;
     }
+    p {
+      line-height: 1.6;
+    }
     .footer {
       margin-top: 3rem;
       font-size: 0.9rem;
@@ -27,15 +30,15 @@
   </style>
 </head>
 <body>
-  <h1>Dost App– Account & Data Deletion Policy</h1>
+  <h1>Dost App – Account & Data Deletion Policy</h1>
 
   <p><strong>Your Privacy. Your Control.</strong></p>
 
-  <p>At <strong> Dost</strong>, we take privacy seriously. Users have full control to delete their account and all personal data anytime through the app.</p>
+  <p>At <strong>Dost</strong>, we take privacy seriously. Users have full control to delete their account and all personal data anytime through the app.</p>
 
   <h2>🛠️ How to Delete Your Account:</h2>
   <ul>
-    <li>Open the <strong>AI Dost</strong> app</li>
+    <li>Open the <strong>Dost App</strong></li>
     <li>Go to <strong>Profile</strong></li>
     <li>Click on <strong>SOS</strong></li>
     <li>Tap <strong>Confirm Account & Data Deletion</strong></li>
